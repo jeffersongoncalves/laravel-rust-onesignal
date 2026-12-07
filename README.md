@@ -2,6 +2,10 @@
 
 # Laravel Rust OneSignal
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-onesignal?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-onesignal/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-onesignal/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-onesignal/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-onesignal?style=flat-square)](LICENSE.md)
+
 [OneSignal](https://onesignal.com/) API client for [Laravel for Rust](https://laravel.com/rust): push, email and SMS notifications, segments, users, templates and app info.
 
 Rust port of [jeffersongoncalves/laravel-onesignal](https://github.com/jeffersongoncalves/laravel-onesignal). `send` takes a `Notification` whose `Audience` replaces the PHP package's mutually exclusive segment/email/player/alias arguments.
