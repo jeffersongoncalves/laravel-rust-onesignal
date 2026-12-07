@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-onesignal"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "OneSignal API client for Laravel for Rust: push, email and SMS notifications, segments, users, templates and app info"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-onesignal"
+keywords = ["laravel", "onesignal", "push-notifications", "notifications", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
