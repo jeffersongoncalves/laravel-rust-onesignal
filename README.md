@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-onesignal](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-onesignal = { git = "https://github.com/jeffersongoncalves/laravel-rust-onesignal" }
+laravel-rust-onesignal = "0.1"
 ```
 
 ```rust
